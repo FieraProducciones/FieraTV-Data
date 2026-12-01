@@ -7235,6 +7235,21 @@
         "name": "📺BRASIL DEPORTES",
         "samples": [
             {
+                "_local_id": 5149,
+                "_local_category_id": 225,
+                "section": "live",
+                "name": "SPORTV 1",
+                "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+                "icono": "https://i.postimg.cc/76HXf3RS/sportv.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=51c0ef23b17297e5c01cd7f36dd0a6ce&key=8823f713ba6fdb9bbe0a2ad82d309a4b",
+                "headers": {
+                    "Origin": "https://www.primevideo.com",
+                    "Referer": "https://www.primevideo.com/",
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+                }
+            },
+            {
                 "_local_id": 5141,
                 "_local_category_id": 225,
                 "section": "live",
@@ -7352,21 +7367,6 @@
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5149,
-                "_local_category_id": 225,
-                "section": "live",
-                "name": "SPORTV 1",
-                "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-                "icono": "https://i.postimg.cc/76HXf3RS/sportv.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=51c0ef23b17297e5c01cd7f36dd0a6ce&key=8823f713ba6fdb9bbe0a2ad82d309a4b",
-                "headers": {
-                    "Origin": "https://www.primevideo.com",
-                    "Referer": "https://www.primevideo.com/",
-                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
                 }
             },
             {
