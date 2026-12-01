@@ -4637,16 +4637,6 @@
         "name": "INFANTILES BRASIL",
         "samples": [
             {
-                "_local_id": 4897,
-                "_local_category_id": 212,
-                "section": "live",
-                "name": "CARTOON NETWORK BR",
-                "url": "http://45.162.64.114/CARTOON_NETWORK/index.m3u8",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/cartoon_8e11494636284b90aa4b493630235b49.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 4899,
                 "_local_category_id": 212,
                 "section": "live",
