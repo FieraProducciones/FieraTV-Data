@@ -5285,16 +5285,6 @@
                 "icono": "https://yt3.googleusercontent.com/uLK0M-UOkknC-rIdu_fGsrMHhGeRT2zOnx_xGpfHY0dJcOGXZbBO0Rofil8-SH6I58_7m2y4jg=s900-c-k-c0x00ffffff-no-rj",
                 "type": "HLS",
                 "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3370,
-                "_local_category_id": 124,
-                "section": "live",
-                "name": "ESPN 5",
-                "url": "http://46.151.196.223:14450/",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/kt4rv4iBE9Hp_hI5xaghHw?tags=CH_LOGO",
-                "type": "HLS",
-                "drm_license_uri": ""
             }
         ]
     },
@@ -7221,6 +7211,16 @@
                 "name": "ESPN 2",
                 "url": "http://46.151.196.223:14438/",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-2_f45bffc4bea445d1becfc4ab30fa6513.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3370,
+                "_local_category_id": 225,
+                "section": "live",
+                "name": "ESPN 5",
+                "url": "http://46.151.196.223:14450/",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/kt4rv4iBE9Hp_hI5xaghHw?tags=CH_LOGO",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
