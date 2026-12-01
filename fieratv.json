@@ -5287,16 +5287,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 3300,
-                "_local_category_id": 124,
-                "section": "live",
-                "name": "SFT COMBATE",
-                "url": "https://hrm-sftc.otteravision.com/hrm/sftc/sftc_720p_high.m3u8",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsuLAT8ykGrAdcNkCPARfDxKsycu5-zAFrYWA6wHr2NHji9qdY6lyvkFA&s=10",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 3368,
                 "_local_category_id": 124,
                 "section": "live",
@@ -7234,6 +7224,16 @@
         "section": "live",
         "name": "📺BRASIL DEPORTES",
         "samples": [
+            {
+                "_local_id": 3300,
+                "_local_category_id": 225,
+                "section": "live",
+                "name": "SFT COMBATE",
+                "url": "https://hrm-sftc.otteravision.com/hrm/sftc/sftc_720p_high.m3u8",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsuLAT8ykGrAdcNkCPARfDxKsycu5-zAFrYWA6wHr2NHji9qdY6lyvkFA&s=10",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
             {
                 "_local_id": 5149,
                 "_local_category_id": 225,
