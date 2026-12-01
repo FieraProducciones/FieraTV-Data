@@ -7300,6 +7300,19 @@
                 }
             },
             {
+                "_local_id": 5154,
+                "_local_category_id": 225,
+                "section": "live",
+                "name": "GETV",
+                "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fastp1080.m3u8",
+                "icono": "https://i.postimg.cc/T1zTXD3M/GE-TV-logo-png-utm-source-commons-wikimedia.png",
+                "type": "HLS",
+                "drm_license_uri": "",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
                 "_local_id": 5141,
                 "_local_category_id": 225,
                 "section": "live",
@@ -7416,21 +7429,6 @@
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5154,
-                "_local_category_id": 225,
-                "section": "live",
-                "name": "GETV",
-                "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fastp1080.m3u8",
-                "icono": "https://i.postimg.cc/T1zTXD3M/GE-TV-logo-png-utm-source-commons-wikimedia.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
             }
