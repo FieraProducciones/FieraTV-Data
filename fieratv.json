@@ -1350,8 +1350,13 @@
                 "name": "TROPICALIA",
                 "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8?checkedby:iptvcat.net",
                 "icono": "",
-                "type": "HLS",
-                "drm_license_uri": ""
+                "type": "CLEARKEY",
+                "drm_license_uri": "",
+                "headers": {
+                    "Origin": "checkedby:iptvcat.net",
+                    "Referer": "iptvcat.net",
+                    "User-Agent": "iptvcat.net"
+                }
             },
             {
                 "_local_id": 3205,
