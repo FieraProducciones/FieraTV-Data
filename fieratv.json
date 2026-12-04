@@ -1324,6 +1324,16 @@
         "name": "PARAGUAY - STREAMING - MEDIA",
         "samples": [
             {
+                "_local_id": 5234,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "TROPICALIA",
+                "url": "https://list.iptvcat.net/my_list/s/ef1828364ffe53a2da9f3645f5c754d4.m3u8",
+                "icono": "",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 4920,
                 "_local_category_id": 112,
                 "section": "live",
