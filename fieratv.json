@@ -2384,16 +2384,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 4885,
-                "_local_category_id": 116,
-                "section": "live",
-                "name": "BAND NEWS",
-                "url": "http://45.162.64.114/BAND_NEWS/index.m3u8",
-                "icono": "https://static.wikia.nocookie.net/logopedia/images/8/82/BandNews_2019_Logo_blue.png/revision/latest/scale-to-width-down/250?cb=20190321005538",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 4881,
                 "_local_category_id": 116,
                 "section": "live",
