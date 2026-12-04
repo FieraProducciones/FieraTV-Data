@@ -2404,6 +2404,21 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 5132,
+                "_local_category_id": 116,
+                "section": "live",
+                "name": "BAND NEW",
+                "url": "https://edge-live02-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDc0MDAwIiwic2lwIjoiNDUuMTUwLjg1LjIwMiIsInBhdGgiOiIvbGl2ZS9jNGVkcy9OT1RJQ0lBU19QWV9DNC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDBjNTEzN2UxNGQ2ZGU3NCIsInNlc3Npb25faWQiOiIzYWI4MjZkMWE3MzQ1MDQ0ODEzNTk0M2Q0Mzk3ZGExNy0xNzk2MzAxMTk2LTQyMSIsImNsaWVudF9pZCI6ImZsb3c6NjA2NjE3NC0tZmxvdzo2MDY2MTc0OlAiLCJkZXZpY2VfaWQiOiIzYWI4MjZkMWE3MzQ1MDQ0ODEzNTk0M2Q0Mzk3ZGExNyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IN_S2EAsk85n78NfODDb73jnlYMCywyL3ZPdFpHnY9491rdwFyU_yDpssyV8Uqhvc4crJXdgnOiJxw49fJ2ICA==/live/c7eds/Bandeirantes/SA_Live_dash_enc/Bandeirantes.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/d_FcWASM1xgeCZK84K38Tw?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=05b5f756dd02396030dbc3e7111f82cb&key=02a69e6b83300b34ed4635c02347b916",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
                 "_local_id": 3295,
                 "_local_category_id": 116,
                 "section": "live",
@@ -2452,21 +2467,6 @@
                 "icono": "https://www.camara.leg.br/tema/assets/images/imagens-compartilhamento/tv-camara.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5132,
-                "_local_category_id": 116,
-                "section": "live",
-                "name": "BAND NEW",
-                "url": "https://edge-live02-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDc0MDAwIiwic2lwIjoiNDUuMTUwLjg1LjIwMiIsInBhdGgiOiIvbGl2ZS9jNGVkcy9OT1RJQ0lBU19QWV9DNC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDBjNTEzN2UxNGQ2ZGU3NCIsInNlc3Npb25faWQiOiIzYWI4MjZkMWE3MzQ1MDQ0ODEzNTk0M2Q0Mzk3ZGExNy0xNzk2MzAxMTk2LTQyMSIsImNsaWVudF9pZCI6ImZsb3c6NjA2NjE3NC0tZmxvdzo2MDY2MTc0OlAiLCJkZXZpY2VfaWQiOiIzYWI4MjZkMWE3MzQ1MDQ0ODEzNTk0M2Q0Mzk3ZGExNyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.IN_S2EAsk85n78NfODDb73jnlYMCywyL3ZPdFpHnY9491rdwFyU_yDpssyV8Uqhvc4crJXdgnOiJxw49fJ2ICA==/live/c7eds/Bandeirantes/SA_Live_dash_enc/Bandeirantes.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/d_FcWASM1xgeCZK84K38Tw?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=05b5f756dd02396030dbc3e7111f82cb&key=02a69e6b83300b34ed4635c02347b916",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
             },
             {
                 "_local_id": 5133,
