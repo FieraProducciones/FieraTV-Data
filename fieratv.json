@@ -2691,16 +2691,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 4896,
-                "_local_category_id": 211,
-                "section": "live",
-                "name": "CNN BR",
-                "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
-                "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/CNN_Brasil_%28red_background%29.svg/250px-CNN_Brasil_%28red_background%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 4902,
                 "_local_category_id": 211,
                 "section": "live",
