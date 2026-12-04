@@ -1334,22 +1334,22 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 5234,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "TROPICALIA",
-                "url": "https://list.iptvcat.net/my_list/s/ef1828364ffe53a2da9f3645f5c754d4.m3u8",
-                "icono": "",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 3202,
                 "_local_category_id": 112,
                 "section": "live",
                 "name": "E40 TV",
                 "url": "https://rds3gen.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5234,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "TROPICALIA",
+                "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8?checkedby:iptvcat.net",
+                "icono": "",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
