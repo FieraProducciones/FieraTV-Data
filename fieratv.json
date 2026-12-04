@@ -2504,16 +2504,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 5137,
-                "_local_category_id": 116,
-                "section": "live",
-                "name": "FUTURA",
-                "url": "http://170.83.49.66:8083/FUTURAHD/index.m3u8",
-                "icono": "https://i.postimg.cc/8CGBDSH5/960px-Canal-Futura.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 5138,
                 "_local_category_id": 116,
                 "section": "live",
