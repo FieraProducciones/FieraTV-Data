@@ -2651,6 +2651,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 4894,
+                "_local_category_id": 211,
+                "section": "live",
+                "name": "GLOBO PLAY NOVELAS",
+                "url": "https://list.iptvcat.net/my_list/s/12f7652d98bfb984d26d786de8dc395b.m3u8",
+                "icono": "https://mir-s3-cdn-cf.behance.net/projects/404/9be3d0239191925.Y3JvcCwxNDM4LDExMjUsMjc0LDA.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 3309,
                 "_local_category_id": 211,
                 "section": "live",
@@ -2677,16 +2687,6 @@
                 "name": "FISH TV",
                 "url": "http://186.219.52.187:80/fishtv/index.m3u8",
                 "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2Gm9ch_hdhE7pDIwzM9hZcto8GO4u-f8qggQHB4jfmLNqz2SGWEk6MlVNwrbbREzBJi83JA0PHaq7GrDOMggpCkQddsN7inQHznV2fTh6e8Rx3jpSUPpUUjOQwkxZx93Bl1RdobS1mCo/s1600/logo-fishtv-blog1-770x439_c.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4894,
-                "_local_category_id": 211,
-                "section": "live",
-                "name": "GLOBO PLAY NOVELAS",
-                "url": "http://79.127.238.228:14455",
-                "icono": "https://mir-s3-cdn-cf.behance.net/projects/404/9be3d0239191925.Y3JvcCwxNDM4LDExMjUsMjc0LDA.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
