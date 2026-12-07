@@ -693,16 +693,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 4798,
-                "_local_category_id": 108,
-                "section": "live",
-                "name": "TRECE",
-                "url": "http://45.170.130.224:8000/play/a050/index.m3u8?hls",
-                "icono": "https://imagizer.imageshack.com/img923/6480/niEVH5.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 3181,
                 "_local_category_id": 108,
                 "section": "live",
@@ -724,6 +714,16 @@
                 "name": "ABC HD",
                 "url": "https://list.iptvcat.net/my_list/s/3fc7b57059b6198a6901e02b33a5051a.m3u8",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/abc-color_9e090c2d22614f17a512b5321bbae884.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4798,
+                "_local_category_id": 108,
+                "section": "live",
+                "name": "TRECE",
+                "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/6480/niEVH5.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
