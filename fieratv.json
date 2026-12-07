@@ -5,6 +5,16 @@
         "name": "FIERA PRODUCCIONES",
         "samples": [
             {
+                "_local_id": 5189,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "ACCION",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200",
+                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/accion_thumbnail_1x1_1.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 4524,
                 "_local_category_id": 107,
                 "section": "live",
