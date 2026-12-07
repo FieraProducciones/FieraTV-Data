@@ -683,6 +683,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 3988,
+                "_local_category_id": 108,
+                "section": "live",
+                "name": "LA TRIBU HD",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/9202.ts",
+                "icono": "https://i.postimg.cc/cLqxm5XL/unicanal.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 3177,
                 "_local_category_id": 108,
                 "section": "live",
@@ -724,16 +734,6 @@
                 "name": "TRECE",
                 "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
                 "icono": "https://imagizer.imageshack.com/img923/6480/niEVH5.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3988,
-                "_local_category_id": 108,
-                "section": "live",
-                "name": "LA TRIBU HD",
-                "url": "http://45.170.130.224:8000/play/a04y/index.m3u8?hls",
-                "icono": "https://i.postimg.cc/cLqxm5XL/unicanal.png",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
