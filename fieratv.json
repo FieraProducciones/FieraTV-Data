@@ -2586,6 +2586,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 5237,
+                "_local_category_id": 211,
+                "section": "live",
+                "name": "TELECINE TOUCH",
+                "url": "http://45.185.15.154:9080/stream/29/index.m3u8",
+                "icono": "https://programacao.tv/imagens/tc-touch.webp",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 4904,
                 "_local_category_id": 211,
                 "section": "live",
