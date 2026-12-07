@@ -4827,16 +4827,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 4851,
-                "_local_category_id": 209,
-                "section": "live",
-                "name": "LA 1 HD",
-                "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458004.m3u8",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/7/76/La_1_HD_TVE.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 4852,
                 "_local_category_id": 209,
                 "section": "live",
