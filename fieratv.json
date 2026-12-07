@@ -683,6 +683,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 3184,
+                "_local_category_id": 108,
+                "section": "live",
+                "name": "ABC HD",
+                "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
+                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/abc-color_9e090c2d22614f17a512b5321bbae884.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 3988,
                 "_local_category_id": 108,
                 "section": "live",
@@ -716,16 +726,6 @@
                     "Referer": "https://www.snt.com.py/",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "_local_id": 3184,
-                "_local_category_id": 108,
-                "section": "live",
-                "name": "ABC HD",
-                "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8?checkedby:iptvcat.net",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/abc-color_9e090c2d22614f17a512b5321bbae884.png",
-                "type": "HLS",
-                "drm_license_uri": ""
             },
             {
                 "_local_id": 4798,
