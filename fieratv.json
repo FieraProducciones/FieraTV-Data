@@ -6003,6 +6003,113 @@
         ]
     },
     {
+        "_local_id": 229,
+        "section": "live",
+        "name": "📺FREE TV LIVE",
+        "samples": [
+            {
+                "_local_id": 5189,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "ACCION",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200",
+                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/accion_thumbnail_1x1_1.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5190,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "ASIA",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16335",
+                "icono": "https://i.postimg.cc/pLFRF9WY/FAST-CHANNELS-Free-TVAsia-logo-2000x2000-150x150.webp",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5191,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "CLASICO",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16324",
+                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/clasico_thumbnail_1x1.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5192,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "SURENO",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16201",
+                "icono": "https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/sureno_thumbnail_1x1_1.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5193,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "ESTELAR",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16204",
+                "icono": "https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/estelar_thumbnail_1x1_1.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5194,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "BANDA",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16207",
+                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/banda_thumbnail_1x1_0.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5195,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "TERROR",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16213",
+                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/terror_thumbnail_1x1_0.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5196,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "FAMILIA",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16217",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi1zMtNphszTEtilM8NDfKAy_tp7f9y_0SW9rLIB5_-w&s=10",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5197,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "LIVE",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16218",
+                "icono": "",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5198,
+                "_local_category_id": 229,
+                "section": "live",
+                "name": "DRAMA",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16220",
+                "icono": "https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/drama_thumbnail_1x1_1.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            }
+        ]
+    },
+    {
         "_local_id": 132,
         "section": "live",
         "name": "CANALES RELIGIOSOS",
@@ -7529,113 +7636,6 @@
                     "Referer": "https://la18hd.su/",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
-            }
-        ]
-    },
-    {
-        "_local_id": 229,
-        "section": "live",
-        "name": "📺FREE TV LIVE",
-        "samples": [
-            {
-                "_local_id": 5189,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "ACCION",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200",
-                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/accion_thumbnail_1x1_1.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5190,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "ASIA",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16335",
-                "icono": "https://i.postimg.cc/pLFRF9WY/FAST-CHANNELS-Free-TVAsia-logo-2000x2000-150x150.webp",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5191,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "CLASICO",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16324",
-                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/clasico_thumbnail_1x1.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5192,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "SURENO",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16201",
-                "icono": "https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/sureno_thumbnail_1x1_1.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5193,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "ESTELAR",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16204",
-                "icono": "https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/estelar_thumbnail_1x1_1.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5194,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "BANDA",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16207",
-                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/banda_thumbnail_1x1_0.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5195,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "TERROR",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16213",
-                "icono": "https://img2.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/terror_thumbnail_1x1_0.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5196,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "FAMILIA",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16217",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi1zMtNphszTEtilM8NDfKAy_tp7f9y_0SW9rLIB5_-w&s=10",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5197,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "LIVE",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16218",
-                "icono": "",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5198,
-                "_local_category_id": 229,
-                "section": "live",
-                "name": "DRAMA",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16220",
-                "icono": "https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/drama_thumbnail_1x1_1.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
             }
         ]
     }
