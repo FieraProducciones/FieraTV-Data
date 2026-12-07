@@ -1309,188 +1309,6 @@
         ]
     },
     {
-        "_local_id": 112,
-        "section": "live",
-        "name": "PARAGUAY - STREAMING - MEDIA",
-        "samples": [
-            {
-                "_local_id": 4920,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "POPU TV",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/1626233.ts",
-                "icono": "https://i.postimg.cc/hGPg2J7S/Uq-Cogy-Z.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5234,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "TROPICALIA",
-                "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8",
-                "icono": "https://radiosdeparaguay.com.py/wp-content/uploads/2020/12/TROPICALIA-RADIO.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "checkedby:iptvcat.net",
-                    "Referer": "iptvcat.net",
-                    "User-Agent": "iptvcat.net"
-                }
-            },
-            {
-                "_local_id": 3202,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "E40 TV",
-                "url": "https://rds3gen.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3205,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "VENUS MEDIA",
-                "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/2205/Y6CnVw.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3204,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "FARRA PLAY",
-                "url": "http://159.203.148.226/live/farra_src.m3u8",
-                "icono": "https://i.ibb.co/99DzY4J/farra-play.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3203,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "HEI",
-                "url": "https://rds3gen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPFwSPG_-lxooUYCupG7_-e2yPX_57oBXCdg&s",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3206,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "ROCK & POP",
-                "url": "https://rockandpop.b-cdn.net/720p.m3u8",
-                "icono": "https://imagizer.imageshack.com/img922/7894/IbqPK2.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3201,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "ASPEN MUSIC",
-                "url": "https://rds3gen.desdeparaguay.net/aspentv/aspentv/playlist.m3u8",
-                "icono": "https://i.ibb.co/sJRyc31/aspen-classic.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3215,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "CAD",
-                "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf7iVAToJaqZmCL3go8qFMGrtiRL_e3-R2ds5x9el-8A&s",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3207,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "BM - BRUNO MASI",
-                "url": "https://video.hostingcaaguazu.com:19360/brunomasi/brunomasi.m3u8",
-                "icono": "https://imagizer.imageshack.com/img924/8935/xHPm6n.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3208,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "DISMAR",
-                "url": "https://copacogen.desdeparaguay.net/dismartv/dismartv/chunklist_w1778163002.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/573/ZJAPK9.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3209,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "GO",
-                "url": "https://copacogen.desdeparaguay.net/gotv/gotv/chunklist_w984478980.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/5273/WpMo25.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3210,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "UGA",
-                "url": "https://copacogen.desdeparaguay.net/ugatv/ugatv/chunklist_w1782625039.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/5803/H9C16T.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3211,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "VILLA ELISA TV",
-                "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/chunklist_w690060243.m3u8",
-                "icono": "https://imagizer.imageshack.com/img921/7489/tE7j9r.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3213,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "RADIO NACIONAL DEL PARAGUAY",
-                "url": "https://stream.paraguaytv.gov.py/memfs/ea8a90e9-10f7-4b00-8e88-42f4a838d74b_output_0.m3u8?session=R3UBswJmJ47V3vPjJHxW3v",
-                "icono": "https://imagizer.imageshack.com/img923/3126/kpsWhM.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3214,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "REPUBLICA TV",
-                "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/chunklist_w307468788.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/6656/CBdfQf.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4127,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "CENTER TV CAPIATA",
-                "url": "https://cloudtv.streaming.com.py:443/centertv/centertv/chunklist_w413941666.m3u8",
-                "icono": "https://i.ibb.co/4RH8bgJF/WA-1785541065481.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            }
-        ]
-    },
-    {
         "_local_id": 113,
         "section": "live",
         "name": "PARAGUAY INTERIORES 🇵🇾",
@@ -2033,6 +1851,188 @@
                     "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
+            }
+        ]
+    },
+    {
+        "_local_id": 112,
+        "section": "live",
+        "name": "PARAGUAY - STREAMING - MEDIA",
+        "samples": [
+            {
+                "_local_id": 4920,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "POPU TV",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/1626233.ts",
+                "icono": "https://i.postimg.cc/hGPg2J7S/Uq-Cogy-Z.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5234,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "TROPICALIA",
+                "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8",
+                "icono": "https://radiosdeparaguay.com.py/wp-content/uploads/2020/12/TROPICALIA-RADIO.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": "",
+                "headers": {
+                    "Origin": "checkedby:iptvcat.net",
+                    "Referer": "iptvcat.net",
+                    "User-Agent": "iptvcat.net"
+                }
+            },
+            {
+                "_local_id": 3202,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "E40 TV",
+                "url": "https://rds3gen.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
+                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3205,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "VENUS MEDIA",
+                "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/2205/Y6CnVw.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3204,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "FARRA PLAY",
+                "url": "http://159.203.148.226/live/farra_src.m3u8",
+                "icono": "https://i.ibb.co/99DzY4J/farra-play.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3203,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "HEI",
+                "url": "https://rds3gen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPFwSPG_-lxooUYCupG7_-e2yPX_57oBXCdg&s",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3206,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "ROCK & POP",
+                "url": "https://rockandpop.b-cdn.net/720p.m3u8",
+                "icono": "https://imagizer.imageshack.com/img922/7894/IbqPK2.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3201,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "ASPEN MUSIC",
+                "url": "https://rds3gen.desdeparaguay.net/aspentv/aspentv/playlist.m3u8",
+                "icono": "https://i.ibb.co/sJRyc31/aspen-classic.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3215,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "CAD",
+                "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf7iVAToJaqZmCL3go8qFMGrtiRL_e3-R2ds5x9el-8A&s",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3207,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "BM - BRUNO MASI",
+                "url": "https://video.hostingcaaguazu.com:19360/brunomasi/brunomasi.m3u8",
+                "icono": "https://imagizer.imageshack.com/img924/8935/xHPm6n.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3208,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "DISMAR",
+                "url": "https://copacogen.desdeparaguay.net/dismartv/dismartv/chunklist_w1778163002.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/573/ZJAPK9.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3209,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "GO",
+                "url": "https://copacogen.desdeparaguay.net/gotv/gotv/chunklist_w984478980.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/5273/WpMo25.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3210,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "UGA",
+                "url": "https://copacogen.desdeparaguay.net/ugatv/ugatv/chunklist_w1782625039.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/5803/H9C16T.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3211,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "VILLA ELISA TV",
+                "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/chunklist_w690060243.m3u8",
+                "icono": "https://imagizer.imageshack.com/img921/7489/tE7j9r.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3213,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "RADIO NACIONAL DEL PARAGUAY",
+                "url": "https://stream.paraguaytv.gov.py/memfs/ea8a90e9-10f7-4b00-8e88-42f4a838d74b_output_0.m3u8?session=R3UBswJmJ47V3vPjJHxW3v",
+                "icono": "https://imagizer.imageshack.com/img923/3126/kpsWhM.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3214,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "REPUBLICA TV",
+                "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/chunklist_w307468788.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/6656/CBdfQf.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4127,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "CENTER TV CAPIATA",
+                "url": "https://cloudtv.streaming.com.py:443/centertv/centertv/chunklist_w413941666.m3u8",
+                "icono": "https://i.ibb.co/4RH8bgJF/WA-1785541065481.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
             }
         ]
     },
