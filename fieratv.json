@@ -1324,21 +1324,6 @@
         "name": "PARAGUAY - STREAMING - MEDIA",
         "samples": [
             {
-                "_local_id": 5234,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "TROPICALIA",
-                "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8?checkedby:iptvcat.net",
-                "icono": "https://radiosdeparaguay.com.py/wp-content/uploads/2020/12/TROPICALIA-RADIO.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "checkedby:iptvcat.net",
-                    "Referer": "iptvcat.net",
-                    "User-Agent": "iptvcat.net"
-                }
-            },
-            {
                 "_local_id": 4920,
                 "_local_category_id": 112,
                 "section": "live",
@@ -1347,6 +1332,21 @@
                 "icono": "https://i.postimg.cc/hGPg2J7S/Uq-Cogy-Z.png",
                 "type": "HLS",
                 "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5234,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "TROPICALIA",
+                "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8",
+                "icono": "https://radiosdeparaguay.com.py/wp-content/uploads/2020/12/TROPICALIA-RADIO.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": "",
+                "headers": {
+                    "Origin": "checkedby:iptvcat.net",
+                    "Referer": "iptvcat.net",
+                    "User-Agent": "iptvcat.net"
+                }
             },
             {
                 "_local_id": 3202,
