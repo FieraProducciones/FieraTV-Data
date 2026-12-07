@@ -6707,6 +6707,273 @@
         ]
     },
     {
+        "_local_id": 226,
+        "section": "live",
+        "name": "📺DEPORTES 2026",
+        "samples": [
+            {
+                "_local_id": 5155,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "DANZ F1",
+                "url": "http://45.134.141.161:2200/ARG/Formula_1_HD/tracks-v1a1/mono.m3u8",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png",
+                "type": "HLS",
+                "drm_license_uri": "",
+                "headers": {
+                    "Origin": "",
+                    "Referer": "",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5156,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "DIRECTV 1",
+                "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/YIJDr-r03_wmAKa8DzDDew?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=4f4c3a9912ea752e88f4497864a1bc8b&key=278128004fe8c6ffb2cd2a0c154a241a",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5157,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "DIRECTV 2",
+                "url": "http://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/Ol1k8o68C2JoewlB-N2rrw?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=83f81c4cc1443991543de4e22eea7586&key=ddfd7ca653d6f35543d8edb3c688e20f",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5158,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "DIRECTV +",
+                "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/kp7qfx2tly/out/v1/bbfb730b45b74d4ea875d75786ea3f13/cenc-sd.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/Ol1k8o68C2JoewlB-N2rrw?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=8afa490e1640be969729fb459182e4ec&key=6f129820cdd5b6978a98c604c72cf05b",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5159,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "DSPORTS-FLOW",
+                "url": "https://edge-live32-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2ODE5MTM0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuNDUiLCJwYXRoIjoiL2xpdmUvYzVlZHMvQUJDX1RWX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIxMjA4NDJjMWE5YzA3ZGRhIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY2NDYzMzMtMzIwIiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIxMDAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.c1wEUwtM0YCUQeornxjBczRfUE-8VEBzRSWNl5UjazRP4V2g7Mv2rrDPLP5jkOd3fDRQGWvvzIepUS_iKkLETQ==/live/c3eds/DSports_1/SA_Live_dash_enc/DSports_1.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/dEOhDb7vsbbZcm6GlzVAHQ?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=86d19904429f78baf98cf1fd481c430e&key=5229197732a9a3e109264b272bd782f2",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.ar",
+                    "Referer": "https://portal.app.flow.com.ar/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5160,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "DSPORTS-FLOW2",
+                "url": "https://edge-live32-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2ODE5MTM0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuNDUiLCJwYXRoIjoiL2xpdmUvYzVlZHMvQUJDX1RWX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIxMjA4NDJjMWE5YzA3ZGRhIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY2NDYzMzMtMzIwIiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIxMDAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.c1wEUwtM0YCUQeornxjBczRfUE-8VEBzRSWNl5UjazRP4V2g7Mv2rrDPLP5jkOd3fDRQGWvvzIepUS_iKkLETQ==/live/c3eds/DSports_2/SA_Live_dash_enc/DSports_2.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/j-4fXBBL4rvQ2EQFknGe_w?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=33848c262a3cc8c0eb8b34cdb9691f04&key=fd8e52ad745cec9e62263928a10f3abd",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.ar",
+                    "Referer": "https://portal.app.flow.com.ar/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5165,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "TUDN",
+                "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/26hxutyti4/out/v1/c7064d5b251a4564b53e0854426b9c8f/cenc.mpd",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTjotJtdjSo_H1OfB2Unxx_wTgBKGBPzAzalyIHiRPyQ&s=10",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=763ce1ebcaf23502c8cf357c6ef423e1&key=0c5e6c0820a1ea28753721db00272411"
+            },
+            {
+                "_local_id": 5166,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "BEIN SPORTS 1",
+                "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+                "icono": "https://app.femon.net/femonplus/panel-contenido/../panel-banners/img/6a453b938650f1.44626215.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=335DAD778109954503DCBB21DC92015F&key=24bfd75d436cbf73168a2a2dccd40281"
+            },
+            {
+                "_local_id": 5167,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "BEIN SPORTS 3",
+                "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+                "icono": "https://app.femon.net/femonplus/panel-contenido/../panel-banners/img/6a582436ada8f2.36468636.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=7995c724a13748ed970840a8ab5bb9b3&key=67bdaf1e2175b9ff682fcdf0e2354b1e"
+            },
+            {
+                "_local_id": 5168,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "PREMIER SPORTS 1",
+                "url": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+                "icono": "https://app.femon.net/femonplus/panel-contenido/../panel-banners/img/6a480d9f740895.29429753.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=1444f4235529f183f0a5a486befe9cdb&key=e5e3fec67a1bb3472a2089c8a0a2557f"
+            },
+            {
+                "_local_id": 5169,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "CLARO SPORT",
+                "url": "https://d1cfxove8uup6f.cloudfront.net/live/20d97871-da2b-4b9a-9ad5-5c1be98c37e1/live.isml/manifest.mpd",
+                "icono": "https://i.postimg.cc/k46mC8VD/330px-Claro-Sports-logo-svg.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5170,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "AYM SPORTS",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16421",
+                "icono": "https://i.postimg.cc/k5GR044s/latest-cb-20260705012333-path-prefix-es.webp",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5171,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "BOWLING TV",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16436",
+                "icono": "https://i.postimg.cc/hvVbwjjV/bowlingtv-logo-rgb-vert.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5172,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "GP TV",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16499",
+                "icono": "https://i.postimg.cc/X7cWfKDZ/Picsart-26-04-15-13-34-15-590.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5173,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "RALLY TV",
+                "url": "https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b83/personal_computer/http/us/es_US/playlist.m3u8",
+                "icono": "https://i.postimg.cc/T2QXHKhW/c951644b70d33cbc70e7e448e483cadf-icon.jpg",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5174,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "BILLIARD TV",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15512",
+                "icono": "https://i.postimg.cc/28GWYGC2/US-STVP-Billiard-TV-Channel-Tile-1000x1000-Square.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5175,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "AUTOS",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15344",
+                "icono": "",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5176,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "REAL MADRID TV",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13446",
+                "icono": "https://i.postimg.cc/JzVgTNVw/real-madrid-c-f-centenario-logo-black-and-white.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5177,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "FTF",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=843",
+                "icono": "https://i.postimg.cc/0QyB4SGP/FTF-White-Marketing-Banner.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5178,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "FOX NHRA",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=867",
+                "icono": "https://i.postimg.cc/cH6VHzD9/User-Files-image-2016-Logos-fox.gif",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5179,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "NBC SPORTS",
+                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=1986",
+                "icono": "https://i.postimg.cc/9QftN7nc/NBC-Sports-2023-svg-utm-source-en-wikipedia.jpg",
+                "type": "HLS",
+                "drm_license_uri": "",
+                "headers": {
+                    "Origin": "",
+                    "Referer": "",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5180,
+                "_local_category_id": 226,
+                "section": "live",
+                "name": "BEIN SPORTS",
+                "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+                "icono": "https://i.postimg.cc/sXf3JqhZ/J5aurrb.png",
+                "type": "HLS",
+                "drm_license_uri": "",
+                "headers": {
+                    "Origin": "https://la18hd.su",
+                    "Referer": "https://la18hd.su/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            }
+        ]
+    },
+    {
         "_local_id": 220,
         "section": "live",
         "name": "📺ESPN URUGUAY",
@@ -7122,273 +7389,6 @@
                 "icono": "https://static.wikia.nocookie.net/logopedia/images/b/b2/Azteca_logo.svg/revision/latest/scale-to-width-down/30?cb=20210425063205",
                 "type": "HLS",
                 "drm_license_uri": ""
-            }
-        ]
-    },
-    {
-        "_local_id": 226,
-        "section": "live",
-        "name": "📺DEPORTES 2026",
-        "samples": [
-            {
-                "_local_id": 5155,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "DANZ F1",
-                "url": "http://45.134.141.161:2200/ARG/Formula_1_HD/tracks-v1a1/mono.m3u8",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5156,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "DIRECTV 1",
-                "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/YIJDr-r03_wmAKa8DzDDew?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=4f4c3a9912ea752e88f4497864a1bc8b&key=278128004fe8c6ffb2cd2a0c154a241a",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5157,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "DIRECTV 2",
-                "url": "http://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/Ol1k8o68C2JoewlB-N2rrw?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=83f81c4cc1443991543de4e22eea7586&key=ddfd7ca653d6f35543d8edb3c688e20f",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5158,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "DIRECTV +",
-                "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/kp7qfx2tly/out/v1/bbfb730b45b74d4ea875d75786ea3f13/cenc-sd.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/Ol1k8o68C2JoewlB-N2rrw?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=8afa490e1640be969729fb459182e4ec&key=6f129820cdd5b6978a98c604c72cf05b",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5159,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "DSPORTS-FLOW",
-                "url": "https://edge-live32-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2ODE5MTM0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuNDUiLCJwYXRoIjoiL2xpdmUvYzVlZHMvQUJDX1RWX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIxMjA4NDJjMWE5YzA3ZGRhIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY2NDYzMzMtMzIwIiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIxMDAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.c1wEUwtM0YCUQeornxjBczRfUE-8VEBzRSWNl5UjazRP4V2g7Mv2rrDPLP5jkOd3fDRQGWvvzIepUS_iKkLETQ==/live/c3eds/DSports_1/SA_Live_dash_enc/DSports_1.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/dEOhDb7vsbbZcm6GlzVAHQ?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=86d19904429f78baf98cf1fd481c430e&key=5229197732a9a3e109264b272bd782f2",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.ar",
-                    "Referer": "https://portal.app.flow.com.ar/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5160,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "DSPORTS-FLOW2",
-                "url": "https://edge-live32-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2ODE5MTM0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuNDUiLCJwYXRoIjoiL2xpdmUvYzVlZHMvQUJDX1RWX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIxMjA4NDJjMWE5YzA3ZGRhIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY2NDYzMzMtMzIwIiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIxMDAiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.c1wEUwtM0YCUQeornxjBczRfUE-8VEBzRSWNl5UjazRP4V2g7Mv2rrDPLP5jkOd3fDRQGWvvzIepUS_iKkLETQ==/live/c3eds/DSports_2/SA_Live_dash_enc/DSports_2.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/j-4fXBBL4rvQ2EQFknGe_w?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=33848c262a3cc8c0eb8b34cdb9691f04&key=fd8e52ad745cec9e62263928a10f3abd",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.ar",
-                    "Referer": "https://portal.app.flow.com.ar/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5165,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "TUDN",
-                "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/26hxutyti4/out/v1/c7064d5b251a4564b53e0854426b9c8f/cenc.mpd",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTjotJtdjSo_H1OfB2Unxx_wTgBKGBPzAzalyIHiRPyQ&s=10",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=763ce1ebcaf23502c8cf357c6ef423e1&key=0c5e6c0820a1ea28753721db00272411"
-            },
-            {
-                "_local_id": 5166,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "BEIN SPORTS 1",
-                "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-                "icono": "https://app.femon.net/femonplus/panel-contenido/../panel-banners/img/6a453b938650f1.44626215.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=335DAD778109954503DCBB21DC92015F&key=24bfd75d436cbf73168a2a2dccd40281"
-            },
-            {
-                "_local_id": 5167,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "BEIN SPORTS 3",
-                "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-                "icono": "https://app.femon.net/femonplus/panel-contenido/../panel-banners/img/6a582436ada8f2.36468636.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=7995c724a13748ed970840a8ab5bb9b3&key=67bdaf1e2175b9ff682fcdf0e2354b1e"
-            },
-            {
-                "_local_id": 5168,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "PREMIER SPORTS 1",
-                "url": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-                "icono": "https://app.femon.net/femonplus/panel-contenido/../panel-banners/img/6a480d9f740895.29429753.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=1444f4235529f183f0a5a486befe9cdb&key=e5e3fec67a1bb3472a2089c8a0a2557f"
-            },
-            {
-                "_local_id": 5169,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "CLARO SPORT",
-                "url": "https://d1cfxove8uup6f.cloudfront.net/live/20d97871-da2b-4b9a-9ad5-5c1be98c37e1/live.isml/manifest.mpd",
-                "icono": "https://i.postimg.cc/k46mC8VD/330px-Claro-Sports-logo-svg.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5170,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "AYM SPORTS",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16421",
-                "icono": "https://i.postimg.cc/k5GR044s/latest-cb-20260705012333-path-prefix-es.webp",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5171,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "BOWLING TV",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16436",
-                "icono": "https://i.postimg.cc/hvVbwjjV/bowlingtv-logo-rgb-vert.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5172,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "GP TV",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16499",
-                "icono": "https://i.postimg.cc/X7cWfKDZ/Picsart-26-04-15-13-34-15-590.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5173,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "RALLY TV",
-                "url": "https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b83/personal_computer/http/us/es_US/playlist.m3u8",
-                "icono": "https://i.postimg.cc/T2QXHKhW/c951644b70d33cbc70e7e448e483cadf-icon.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5174,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "BILLIARD TV",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15512",
-                "icono": "https://i.postimg.cc/28GWYGC2/US-STVP-Billiard-TV-Channel-Tile-1000x1000-Square.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5175,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "AUTOS",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15344",
-                "icono": "",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5176,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "REAL MADRID TV",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13446",
-                "icono": "https://i.postimg.cc/JzVgTNVw/real-madrid-c-f-centenario-logo-black-and-white.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5177,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "FTF",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=843",
-                "icono": "https://i.postimg.cc/0QyB4SGP/FTF-White-Marketing-Banner.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5178,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "FOX NHRA",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=867",
-                "icono": "https://i.postimg.cc/cH6VHzD9/User-Files-image-2016-Logos-fox.gif",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5179,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "NBC SPORTS",
-                "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=1986",
-                "icono": "https://i.postimg.cc/9QftN7nc/NBC-Sports-2023-svg-utm-source-en-wikipedia.jpg",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5180,
-                "_local_category_id": 226,
-                "section": "live",
-                "name": "BEIN SPORTS",
-                "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
-                "icono": "https://i.postimg.cc/sXf3JqhZ/J5aurrb.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "https://la18hd.su",
-                    "Referer": "https://la18hd.su/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
             }
         ]
     },
