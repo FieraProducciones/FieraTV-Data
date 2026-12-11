@@ -641,6 +641,437 @@
         ]
     },
     {
+        "_local_id": 107,
+        "section": "live",
+        "name": "FIERA PRODUCCIONES",
+        "samples": [
+            {
+                "_local_id": 3166,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "FIERA HD",
+                "url": "https://fieratvhd.com/hls/fieratv.m3u8",
+                "icono": "https://imagizer.imageshack.com/img921/4702/OcIpwu.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3169,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "WIZZI TV",
+                "url": "https://fieratvhd.com/hls/wizzitv.m3u8",
+                "icono": "https://imagizer.imageshack.com/img921/223/QiEK5I.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4524,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "FIERA TV 2",
+                "url": "https://live.dyntube.net/live/use2/mobile/Ap1DytFb606cFRrXqJl5uA/ABkDSldZUUMHdWV3SCUnZAFpdSQlDRcRCg/live_a91e6df1312297ac3eaa/live_a91e6df1312297ac3eaa.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3168,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "SKYNET HD",
+                "url": "https://lbgo.bozztv.com/ssh101/ssh101/pyeventos/playlist.m3u8",
+                "icono": "https://imagizer.imageshack.com/img922/2273/CJe9QJ.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5229,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "TV UNICA HD",
+                "url": "https://183.giatvcdn.com/ssh101/ssh101/tvunica/chunks.m3u8",
+                "icono": "https://i.ibb.co/bg65Ng8j/20261118-151431.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3171,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "DRONE TV HD",
+                "url": "https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSevdm_BgINzvVMjW5-ZNLIVIUuMczy6TFuiZ4ctSII6w&s",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3167,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "FIERA TV  EVENTOS",
+                "url": "https://customer-99q9mx4qkcywvxqj.cloudflarestream.com/79b22e61b889a48fab2a1fbc4489faae/manifest/video.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3170,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "RED DIGITAL",
+                "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
+                "icono": "https://imagizer.imageshack.com/img924/5137/GaI9sz.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3172,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "SPACE LIVE",
+                "url": "https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
+                "icono": "https://www.elgrupoinformatico.com/static/manuales/2026/04/plutotv-spacelive-1200x675.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            }
+        ]
+    },
+    {
+        "_local_id": 173,
+        "section": "live",
+        "name": "⚽️DEPORTES ARGENTINA⚽️",
+        "samples": [
+            {
+                "_local_id": 5014,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "FOX SPORTS",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/FoxSports/SA_Live_dash_enc/FoxSports.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/HAq2thFBSFQ6BPwjbeV3mw?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=37730b00a5f92084c47a8129e84559f3&key=a2e20a45a057ff4e7c0bc2ad49e6f3e5",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5015,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "FOX SPORTS 2",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/FoxSports2HD/SA_Live_dash_enc/FoxSports2HD.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/8lNQixZEsN3Eadq_eLSVqg?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=1b0ab680ef94a1842185fa78a830cbd7&key=23129ab5572aeda7607c920655c0dbea",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5016,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "FOX SPORTS 3",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/FoxSports3HD/SA_Live_dash_enc/FoxSports3HD.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/aAian9WeLoU0vTudB9xL2g?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=4629bd0ae30c0e72af111fb948fada1c&key=7864154c679e769e7f164ba083c8fad3",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5027,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "AMERICA SPORTS",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c6eds/America_Sports/SA_Live_dash_enc/America_Sports.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/qPhxg2V8AzmZJNNmXIuRKA?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=3269536fedc69cba1e0281ff62cc4eb9&key=5246eedf4e7af3771f80899db667dede",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5163,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "NBA",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c6eds/NBA_TV/SA_Live_dash_enc/NBA_TV.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/hbMAAzaqDDeSCIBhaCW_OQ?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=1a9ded52bb6b4a95ceaf0225f6ec950d&key=96ddfcf278a5103f3a4535efcb3cada2",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5161,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "PX SPORTS",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/PX_Sports/SA_Live_dash_enc/PX_Sports.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/_3oo9pwvNsFdzJfzNdx2zQ?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=61973e2f6b81657862b645fe2a34416a&key=2786c5b66d05cf6f1a42b8c270453319",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5164,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "SHOW SPORT",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c4eds/Show_Sports/SA_Live_dash_enc/Show_Sports.mpd",
+                "icono": "https://canalshowsport.com.ar/wp-content/uploads/2025/08/logo2025SSazul.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=SYHFnDMcrP_3A5CpmxAnnQ&key=dgN9AbRP8eK-XB0I-7HwTg",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5162,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "GOLF CHANNEL",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c6eds/Golf_Channel/SA_Live_dash_enc/Golf_Channel.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/zqVvs3FsL8K_dCUnWqt7SA?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=fdd337296e43e69aefee1bbc4f04e663&key=d9883167d78827a0ec24dae99e03a3e2",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 4550,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "ESPN HD",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12574.ts",
+                "icono": "https://i.ibb.co/s37NZCT/espn-1B.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4551,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "ESPN 2",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/85198.ts",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/xKnV97ikPChURV31DHG-QA?tags=CH_LOGO",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4552,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "ESPN 3",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12591.ts",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/hX_A9FUehJQN6okvA8gX8Q?tags=CH_LOGO",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4553,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "ESPN 4",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12600.ts",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/jGyt-p8MW55TcZMkzRBHLw?tags=CH_LOGO",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4554,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "ESPN 5",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12607.ts",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/kt4rv4iBE9Hp_hI5xaghHw?tags=CH_LOGO",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4555,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "ESPN 6",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12609.ts",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/stPaOp7uRjk9fBMBh45VKg?tags=CH_LOGO",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4556,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "ESPN 7",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/1624826.m3u8",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/zBcxv9_i-yRUV5K_KUVvmQ?tags=CH_LOGO",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4561,
+                "_local_category_id": 173,
+                "section": "live",
+                "name": "ESPN PREMIUM",
+                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12623.ts",
+                "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            }
+        ]
+    },
+    {
+        "_local_id": 216,
+        "section": "live",
+        "name": "DEPORTES ESPN 🇦🇷",
+        "samples": [
+            {
+                "_local_id": 5017,
+                "_local_category_id": 216,
+                "section": "live",
+                "name": "ESPN PREMIUM",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd",
+                "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=c502892e037a9f34827147b2b24e42cf&key=2531bd34bec6c0e8fa4e07aedb261ade",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5007,
+                "_local_category_id": 216,
+                "section": "live",
+                "name": "ESPN 1",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/ESPN2HD/SA_Live_dash_enc/ESPN2HD.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/YzyDW9aGxP2Ofdm9nXW3lA?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=d079ffa3757e8335611fc48be6ba47ff&key=05059d1cb21b6708a55e9c26fb38e2f3",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5008,
+                "_local_category_id": 216,
+                "section": "live",
+                "name": "ESPN 2",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c6eds/ESPN2_Arg/SA_Live_dash_enc/ESPN2_Arg.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/xKnV97ikPChURV31DHG-QA?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=e6eab53cf8ea962b999c59c298596a65&key=10c103ae76f99620d66fa75f2c03302a",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5009,
+                "_local_category_id": 216,
+                "section": "live",
+                "name": "ESPN 3",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/ESPN3/SA_Live_dash_enc/ESPN3.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/hX_A9FUehJQN6okvA8gX8Q?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=deeed0f44c6b45e064f4d5064486e821&key=bf89ceeb93564ddc603ba6afd8c9266a",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.ar",
+                    "Referer": "https://portal.app.flow.com.ar/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5010,
+                "_local_category_id": 216,
+                "section": "live",
+                "name": "ESPN 4",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/ESPNHD/SA_Live_dash_enc/ESPNHD.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/jGyt-p8MW55TcZMkzRBHLw?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=d02981e6faeacef49c90fdb053ab641d&key=645e13624e933841b1ea35cda1b55bd1",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5011,
+                "_local_category_id": 216,
+                "section": "live",
+                "name": "ESPN 5",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/kt4rv4iBE9Hp_hI5xaghHw?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=cf626de3cadd9bfaf0b85c06aafd2cd0&key=bc2aa7d9e6354e4979ee62b0ec5595c5",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5012,
+                "_local_category_id": 216,
+                "section": "live",
+                "name": "ESPN 6",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/FoxSports3_UY/SA_Live_dash_enc/FoxSports3_UY.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/stPaOp7uRjk9fBMBh45VKg?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=fdac9b45f19959b848f498c8efe15d12&key=c2a6e7acabc370ef792ffacc5e2610a9",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
+                "_local_id": 5013,
+                "_local_category_id": 216,
+                "section": "live",
+                "name": "ESPN 7",
+                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/FoxSports2_UY/SA_Live_dash_enc/FoxSports2_UY.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/zBcxv9_i-yRUV5K_KUVvmQ?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=fdac9b45f19959b848f498c8efe15d12&key=c2a6e7acabc370ef792ffacc5e2610a9",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            }
+        ]
+    },
+    {
         "_local_id": 106,
         "section": "live",
         "name": "DSPORTS - TNT SPORTS PREMIUM",
@@ -872,437 +1303,6 @@
                 "name": "DAZN",
                 "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/9720.ts",
                 "icono": "https://images.pluto.tv/channels/64df7a9a44fe100009b6ac5a/colorLogoPNG.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            }
-        ]
-    },
-    {
-        "_local_id": 107,
-        "section": "live",
-        "name": "FIERA PRODUCCIONES",
-        "samples": [
-            {
-                "_local_id": 3166,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "FIERA HD",
-                "url": "https://fieratvhd.com/hls/fieratv.m3u8",
-                "icono": "https://imagizer.imageshack.com/img921/4702/OcIpwu.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3169,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "WIZZI TV",
-                "url": "https://fieratvhd.com/hls/wizzitv.m3u8",
-                "icono": "https://imagizer.imageshack.com/img921/223/QiEK5I.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4524,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "FIERA TV 2",
-                "url": "https://live.dyntube.net/live/use2/mobile/Ap1DytFb606cFRrXqJl5uA/ABkDSldZUUMHdWV3SCUnZAFpdSQlDRcRCg/live_a91e6df1312297ac3eaa/live_a91e6df1312297ac3eaa.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3168,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "SKYNET HD",
-                "url": "https://lbgo.bozztv.com/ssh101/ssh101/pyeventos/playlist.m3u8",
-                "icono": "https://imagizer.imageshack.com/img922/2273/CJe9QJ.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5229,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "TV UNICA HD",
-                "url": "https://183.giatvcdn.com/ssh101/ssh101/tvunica/chunks.m3u8",
-                "icono": "https://i.ibb.co/bg65Ng8j/20261118-151431.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3171,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "DRONE TV HD",
-                "url": "https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSevdm_BgINzvVMjW5-ZNLIVIUuMczy6TFuiZ4ctSII6w&s",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3167,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "FIERA TV  EVENTOS",
-                "url": "https://customer-99q9mx4qkcywvxqj.cloudflarestream.com/79b22e61b889a48fab2a1fbc4489faae/manifest/video.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3170,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "RED DIGITAL",
-                "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
-                "icono": "https://imagizer.imageshack.com/img924/5137/GaI9sz.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3172,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "SPACE LIVE",
-                "url": "https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
-                "icono": "https://www.elgrupoinformatico.com/static/manuales/2026/04/plutotv-spacelive-1200x675.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            }
-        ]
-    },
-    {
-        "_local_id": 216,
-        "section": "live",
-        "name": "DEPORTES ESPN 🇦🇷",
-        "samples": [
-            {
-                "_local_id": 5017,
-                "_local_category_id": 216,
-                "section": "live",
-                "name": "ESPN PREMIUM",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd",
-                "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=c502892e037a9f34827147b2b24e42cf&key=2531bd34bec6c0e8fa4e07aedb261ade",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5007,
-                "_local_category_id": 216,
-                "section": "live",
-                "name": "ESPN 1",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/ESPN2HD/SA_Live_dash_enc/ESPN2HD.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/YzyDW9aGxP2Ofdm9nXW3lA?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=d079ffa3757e8335611fc48be6ba47ff&key=05059d1cb21b6708a55e9c26fb38e2f3",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5008,
-                "_local_category_id": 216,
-                "section": "live",
-                "name": "ESPN 2",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c6eds/ESPN2_Arg/SA_Live_dash_enc/ESPN2_Arg.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/xKnV97ikPChURV31DHG-QA?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=e6eab53cf8ea962b999c59c298596a65&key=10c103ae76f99620d66fa75f2c03302a",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5009,
-                "_local_category_id": 216,
-                "section": "live",
-                "name": "ESPN 3",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/ESPN3/SA_Live_dash_enc/ESPN3.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/hX_A9FUehJQN6okvA8gX8Q?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=deeed0f44c6b45e064f4d5064486e821&key=bf89ceeb93564ddc603ba6afd8c9266a",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.ar",
-                    "Referer": "https://portal.app.flow.com.ar/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5010,
-                "_local_category_id": 216,
-                "section": "live",
-                "name": "ESPN 4",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/ESPNHD/SA_Live_dash_enc/ESPNHD.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/jGyt-p8MW55TcZMkzRBHLw?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=d02981e6faeacef49c90fdb053ab641d&key=645e13624e933841b1ea35cda1b55bd1",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5011,
-                "_local_category_id": 216,
-                "section": "live",
-                "name": "ESPN 5",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/kt4rv4iBE9Hp_hI5xaghHw?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=cf626de3cadd9bfaf0b85c06aafd2cd0&key=bc2aa7d9e6354e4979ee62b0ec5595c5",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5012,
-                "_local_category_id": 216,
-                "section": "live",
-                "name": "ESPN 6",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/FoxSports3_UY/SA_Live_dash_enc/FoxSports3_UY.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/stPaOp7uRjk9fBMBh45VKg?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=fdac9b45f19959b848f498c8efe15d12&key=c2a6e7acabc370ef792ffacc5e2610a9",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5013,
-                "_local_category_id": 216,
-                "section": "live",
-                "name": "ESPN 7",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/FoxSports2_UY/SA_Live_dash_enc/FoxSports2_UY.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/zBcxv9_i-yRUV5K_KUVvmQ?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=fdac9b45f19959b848f498c8efe15d12&key=c2a6e7acabc370ef792ffacc5e2610a9",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            }
-        ]
-    },
-    {
-        "_local_id": 173,
-        "section": "live",
-        "name": "⚽️DEPORTES ARGENTINA⚽️",
-        "samples": [
-            {
-                "_local_id": 5014,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "FOX SPORTS",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/FoxSports/SA_Live_dash_enc/FoxSports.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/HAq2thFBSFQ6BPwjbeV3mw?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=37730b00a5f92084c47a8129e84559f3&key=a2e20a45a057ff4e7c0bc2ad49e6f3e5",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5015,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "FOX SPORTS 2",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/FoxSports2HD/SA_Live_dash_enc/FoxSports2HD.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/8lNQixZEsN3Eadq_eLSVqg?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=1b0ab680ef94a1842185fa78a830cbd7&key=23129ab5572aeda7607c920655c0dbea",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5016,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "FOX SPORTS 3",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c3eds/FoxSports3HD/SA_Live_dash_enc/FoxSports3HD.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/aAian9WeLoU0vTudB9xL2g?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=4629bd0ae30c0e72af111fb948fada1c&key=7864154c679e769e7f164ba083c8fad3",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5027,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "AMERICA SPORTS",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c6eds/America_Sports/SA_Live_dash_enc/America_Sports.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/qPhxg2V8AzmZJNNmXIuRKA?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=3269536fedc69cba1e0281ff62cc4eb9&key=5246eedf4e7af3771f80899db667dede",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5163,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "NBA",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c6eds/NBA_TV/SA_Live_dash_enc/NBA_TV.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/hbMAAzaqDDeSCIBhaCW_OQ?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=1a9ded52bb6b4a95ceaf0225f6ec950d&key=96ddfcf278a5103f3a4535efcb3cada2",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5161,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "PX SPORTS",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c7eds/PX_Sports/SA_Live_dash_enc/PX_Sports.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/_3oo9pwvNsFdzJfzNdx2zQ?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=61973e2f6b81657862b645fe2a34416a&key=2786c5b66d05cf6f1a42b8c270453319",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5164,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "SHOW SPORT",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c4eds/Show_Sports/SA_Live_dash_enc/Show_Sports.mpd",
-                "icono": "https://canalshowsport.com.ar/wp-content/uploads/2025/08/logo2025SSazul.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=SYHFnDMcrP_3A5CpmxAnnQ&key=dgN9AbRP8eK-XB0I-7HwTg",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 5162,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "GOLF CHANNEL",
-                "url": "https://edge-live02-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTIwMTk0Iiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL05PVElDSUFTX1BZX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3YzIzZmQ2NjVkNDlmNjhmIiwic2Vzc2lvbl9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmLTE3OTY5NDczOTEtNzE0IiwiY2xpZW50X2lkIjoiZmxvdzo2MDY2MTc0LS1mbG93OjYwNjYxNzQ6UCIsImRldmljZV9pZCI6IjVlODlhZGQ2ODBiN2U0YTUyNjE1MjM1MjUwNjcwYmFmIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzYxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LCRF31Ub6NeYI_xHMfNH0asoDQN5oDQtry-1pygqbILisoUcY5eahpkqXt6ag5PEbI_l3uXC_wYg3qnbnpCP_w==/live/c6eds/Golf_Channel/SA_Live_dash_enc/Golf_Channel.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/zqVvs3FsL8K_dCUnWqt7SA?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=fdd337296e43e69aefee1bbc4f04e663&key=d9883167d78827a0ec24dae99e03a3e2",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 4550,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "ESPN HD",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12574.ts",
-                "icono": "https://i.ibb.co/s37NZCT/espn-1B.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4551,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "ESPN 2",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/85198.ts",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/xKnV97ikPChURV31DHG-QA?tags=CH_LOGO",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4552,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "ESPN 3",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12591.ts",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/hX_A9FUehJQN6okvA8gX8Q?tags=CH_LOGO",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4553,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "ESPN 4",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12600.ts",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/jGyt-p8MW55TcZMkzRBHLw?tags=CH_LOGO",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4554,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "ESPN 5",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12607.ts",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/kt4rv4iBE9Hp_hI5xaghHw?tags=CH_LOGO",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4555,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "ESPN 6",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12609.ts",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/stPaOp7uRjk9fBMBh45VKg?tags=CH_LOGO",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4556,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "ESPN 7",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/1624826.m3u8",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/zBcxv9_i-yRUV5K_KUVvmQ?tags=CH_LOGO",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4561,
-                "_local_category_id": 173,
-                "section": "live",
-                "name": "ESPN PREMIUM",
-                "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/12623.ts",
-                "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
                 "type": "HLS",
                 "drm_license_uri": ""
             }
