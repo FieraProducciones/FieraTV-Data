@@ -5,6 +5,16 @@
         "name": "PARAGUAY🇵🇾1",
         "samples": [
             {
+                "_local_id": 3173,
+                "_local_category_id": 108,
+                "section": "live",
+                "name": "TELEFUTURO HD",
+                "url": "https://rds3gen.desdeparaguay.net/telefuturo/telefuturo_alta/index.m3u8?admin=tvaccion",
+                "icono": "https://imagizer.imageshack.com/img924/3497/z1gyEN.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 3176,
                 "_local_category_id": 108,
                 "section": "live",
@@ -18,16 +28,6 @@
                     "Referer": "https://sae13.playlist.ttvnw.net/",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "_local_id": 3173,
-                "_local_category_id": 108,
-                "section": "live",
-                "name": "TELEFUTURO HD",
-                "url": "https://rds3gen.desdeparaguay.net/telefuturo/telefuturo_alta/index.m3u8?admin=tvaccion",
-                "icono": "https://imagizer.imageshack.com/img924/3497/z1gyEN.png",
-                "type": "HLS",
-                "drm_license_uri": ""
             },
             {
                 "_local_id": 3988,
