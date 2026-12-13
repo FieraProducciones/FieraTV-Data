@@ -701,16 +701,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 3204,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "FARRA PLAY",
-                "url": "http://159.203.148.226/live/farra_src.m3u8",
-                "icono": "https://i.ibb.co/99DzY4J/farra-play.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 3203,
                 "_local_category_id": 112,
                 "section": "live",
