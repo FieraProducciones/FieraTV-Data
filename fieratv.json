@@ -1471,16 +1471,6 @@
         "name": "PARAGUAY INTERIORES 🇵🇾",
         "samples": [
             {
-                "_local_id": 3216,
-                "_local_category_id": 113,
-                "section": "live",
-                "name": "MI TV ITAPUA",
-                "url": "https://rds3gen.desdeparaguay.net/mitv/mitv/playlist.m3u8?admin=mitvitapua",
-                "icono": "https://i.postimg.cc/7YM5zdCL/mi-tv-2fbedc2b66b540a6a8070fe9f50137c6.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 4124,
                 "_local_category_id": 113,
                 "section": "live",
@@ -1492,6 +1482,16 @@
                 "headers": {
                     "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
                 }
+            },
+            {
+                "_local_id": 3216,
+                "_local_category_id": 113,
+                "section": "live",
+                "name": "MI TV - HERNANDARIAS",
+                "url": "https://edge.enhdtv.com/8070/tracks-v1a1/mono.m3u8",
+                "icono": "https://i.postimg.cc/7YM5zdCL/mi-tv-2fbedc2b66b540a6a8070fe9f50137c6.png",
+                "type": "HLS",
+                "drm_license_uri": ""
             },
             {
                 "_local_id": 3217,
