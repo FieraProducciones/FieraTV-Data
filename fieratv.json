@@ -646,6 +646,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 3202,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "E40 TV",
+                "url": "https://zn1tf.desdeparaguay.net/e40tv/e40tv_py_alta/chunklist_w357700146.m3u8?k=d36828755211bd2332e9b14f8516ee4e55184630213e18d16db8df4ca09ba22d&exp=1797303304",
+                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 4920,
                 "_local_category_id": 112,
                 "section": "live",
@@ -669,16 +679,6 @@
                     "Referer": "iptvcat.net",
                     "User-Agent": "iptvcat.net"
                 }
-            },
-            {
-                "_local_id": 3202,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "E40 TV",
-                "url": "https://rds3gen.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
-                "type": "HLS",
-                "drm_license_uri": ""
             },
             {
                 "_local_id": 3205,
