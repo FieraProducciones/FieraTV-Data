@@ -534,6 +534,16 @@
                 }
             },
             {
+                "_local_id": 3206,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "ROCK & POP",
+                "url": "https://tigocloud.desdeparaguay.net/rockandpoptv/rockandpoptv_baja/playlist.m3u8",
+                "icono": "https://imagizer.imageshack.com/img922/7894/IbqPK2.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 5239,
                 "_local_category_id": 112,
                 "section": "live",
@@ -557,16 +567,6 @@
                     "Referer": "https://portal.app.flow.com.ar/",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "_local_id": 3206,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "ROCK & POP",
-                "url": "https://tigocloud.desdeparaguay.net/rockandpoptv/rockandpoptv_media/playlist.m3u8",
-                "icono": "https://imagizer.imageshack.com/img922/7894/IbqPK2.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
             },
             {
                 "_local_id": 4939,
