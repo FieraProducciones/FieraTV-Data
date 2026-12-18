@@ -574,22 +574,22 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 3206,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "ROCK & POP",
+                "url": "https://tigocloud.desdeparaguay.net/rockandpoptv/rockandpoptv_alta/playlist.m3u8",
+                "icono": "https://imagizer.imageshack.com/img922/7894/IbqPK2.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 3205,
                 "_local_category_id": 112,
                 "section": "live",
                 "name": "VENUS MEDIA",
                 "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
                 "icono": "https://imagizer.imageshack.com/img923/2205/Y6CnVw.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3206,
-                "_local_category_id": 112,
-                "section": "live",
-                "name": "ROCK & POP",
-                "url": "https://rockandpop.b-cdn.net/720p.m3u8",
-                "icono": "https://imagizer.imageshack.com/img922/7894/IbqPK2.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
