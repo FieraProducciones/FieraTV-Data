@@ -65,6 +65,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 3187,
+                "_local_category_id": 109,
+                "section": "live",
+                "name": "MEGA TV",
+                "url": "https://www.desde-paraguay.com/mega.m3u8",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvLkFN7kPYQjj41H-EcPSmqD6ceZJ3ZiU5pA&s",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 3976,
                 "_local_category_id": 109,
                 "section": "live",
@@ -101,16 +111,6 @@
                 "name": "PRODUCTIVA TV",
                 "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/chunklist_w1145806110.m3u8?admin=nacion",
                 "icono": "https://imagizer.imageshack.com/img921/6462/dpgdDH.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3187,
-                "_local_category_id": 109,
-                "section": "live",
-                "name": "MEGA TV",
-                "url": "https://www.desde-paraguay.com/mega.m3u8",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvLkFN7kPYQjj41H-EcPSmqD6ceZJ3ZiU5pA&s",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
