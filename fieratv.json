@@ -302,21 +302,6 @@
                 }
             },
             {
-                "_local_id": 4925,
-                "_local_category_id": 214,
-                "section": "live",
-                "name": "HEI NOW",
-                "url": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzI1ODcyIiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA1IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjY2OTkxMmMxZmNmYzM0MGUiLCJzZXNzaW9uX2lkIjoiM2FiODI2ZDFhNzM0NTA0NDgxMzU5NDNkNDM5N2RhMTctMTc5NzU1MzA3My0zNTIiLCJjbGllbnRfaWQiOiJmbG93OjYwNjYxNzQtLWZsb3c6NjA2NjE3NDpQIiwiZGV2aWNlX2lkIjoiM2FiODI2ZDFhNzM0NTA0NDgxMzU5NDNkNDM5N2RhMTciLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzNjMiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.L2DE3peLuoBiotr6Y27lO-nwsLEot-jLPNa-uk9kxR2T3VavTtc7w5re4G6HKLp0RR1FTUdkIWPm0HKTssLIrQ==/live/c4eds/HEI_NOW/SA_Live_dash_enc/HEI_NOW.mpd",
-                "icono": "https://i.postimg.cc/tRf0FSzK/hei.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=c0d244daa9dc6f4ee4ce22d500c1eddb&key=abb2d1767b1114c981a0666ad5913c19",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.ar",
-                    "Referer": "https://portal.app.flow.com.ar/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "_local_id": 4915,
                 "_local_category_id": 214,
                 "section": "live",
@@ -572,6 +557,21 @@
                 "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVM4-EzRzlNPD4S-X47UBJSg0OQ-ET1fgkI2rSDxYgayah5fuG1hdSoJUN&s=10",
                 "type": "HLS",
                 "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4925,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "HEI NOW",
+                "url": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzI1ODcyIiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA1IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjY2OTkxMmMxZmNmYzM0MGUiLCJzZXNzaW9uX2lkIjoiM2FiODI2ZDFhNzM0NTA0NDgxMzU5NDNkNDM5N2RhMTctMTc5NzU1MzA3My0zNTIiLCJjbGllbnRfaWQiOiJmbG93OjYwNjYxNzQtLWZsb3c6NjA2NjE3NDpQIiwiZGV2aWNlX2lkIjoiM2FiODI2ZDFhNzM0NTA0NDgxMzU5NDNkNDM5N2RhMTciLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzNjMiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.L2DE3peLuoBiotr6Y27lO-nwsLEot-jLPNa-uk9kxR2T3VavTtc7w5re4G6HKLp0RR1FTUdkIWPm0HKTssLIrQ==/live/c4eds/HEI_NOW/SA_Live_dash_enc/HEI_NOW.mpd",
+                "icono": "https://i.postimg.cc/tRf0FSzK/hei.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php/?keyid=c0d244daa9dc6f4ee4ce22d500c1eddb&key=abb2d1767b1114c981a0666ad5913c19",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.ar",
+                    "Referer": "https://portal.app.flow.com.ar/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
             },
             {
                 "_local_id": 3206,
