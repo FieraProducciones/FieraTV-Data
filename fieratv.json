@@ -15,6 +15,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 4797,
+                "_local_category_id": 109,
+                "section": "live",
+                "name": "SNT HD",
+                "url": "https://ddycmnicl95kp.cloudfront.net/live/25646ipbno2g/master.m3u8",
+                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/snt_7bc364b8e1b049f495af62b271aa81fe.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 3179,
                 "_local_category_id": 109,
                 "section": "live",
@@ -51,16 +61,6 @@
                 "name": "LA TRIBU HD",
                 "url": "http://bitzpro.net:8080/live/fieratvhd/480335tv/9202.ts",
                 "icono": "https://i.postimg.cc/cLqxm5XL/unicanal.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4797,
-                "_local_category_id": 109,
-                "section": "live",
-                "name": "SNT HD",
-                "url": "https://ddycmnicl95kp.cloudfront.net/live/25646ipbno2g/master.m3u8",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/snt_7bc364b8e1b049f495af62b271aa81fe.png",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
