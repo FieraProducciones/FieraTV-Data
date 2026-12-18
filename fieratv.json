@@ -272,6 +272,21 @@
                 }
             },
             {
+                "_local_id": 4937,
+                "_local_category_id": 214,
+                "section": "live",
+                "name": "PY TV",
+                "url": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzI1ODcyIiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA1IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjY2OTkxMmMxZmNmYzM0MGUiLCJzZXNzaW9uX2lkIjoiM2FiODI2ZDFhNzM0NTA0NDgxMzU5NDNkNDM5N2RhMTctMTc5NzU1MzA3My0zNTIiLCJjbGllbnRfaWQiOiJmbG93OjYwNjYxNzQtLWZsb3c6NjA2NjE3NDpQIiwiZGV2aWNlX2lkIjoiM2FiODI2ZDFhNzM0NTA0NDgxMzU5NDNkNDM5N2RhMTciLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzNjMiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.L2DE3peLuoBiotr6Y27lO-nwsLEot-jLPNa-uk9kxR2T3VavTtc7w5re4G6HKLp0RR1FTUdkIWPm0HKTssLIrQ==/live/c7eds/Paraguay_TV/SA_Live_dash_enc/Paraguay_TV.mpd",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/a7d-OOgM-KD2XsTTttgI4w?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=01dd2887ed345bc7642dabdb48d03d01&key=54e68667949f5b569ff0fcd434f4d243",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
                 "_local_id": 4921,
                 "_local_category_id": 214,
                 "section": "live",
@@ -445,21 +460,6 @@
                 "icono": "https://i.postimg.cc/R0GQKYwn/logo-retina-01.png",
                 "type": "CLEARKEY",
                 "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=e100a07dd2f2d90fe04c3eb2b1e9c617&key=3ee25484f1576f563e98c80af276a066",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "_local_id": 4937,
-                "_local_category_id": 214,
-                "section": "live",
-                "name": "PY TV",
-                "url": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzI1ODcyIiwic2lwIjoiMTQ4LjIyMi4xMjkuMjA1IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjY2OTkxMmMxZmNmYzM0MGUiLCJzZXNzaW9uX2lkIjoiM2FiODI2ZDFhNzM0NTA0NDgxMzU5NDNkNDM5N2RhMTctMTc5NzU1MzA3My0zNTIiLCJjbGllbnRfaWQiOiJmbG93OjYwNjYxNzQtLWZsb3c6NjA2NjE3NDpQIiwiZGV2aWNlX2lkIjoiM2FiODI2ZDFhNzM0NTA0NDgxMzU5NDNkNDM5N2RhMTciLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTUiLCJhdWQiOiIzNjMiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.L2DE3peLuoBiotr6Y27lO-nwsLEot-jLPNa-uk9kxR2T3VavTtc7w5re4G6HKLp0RR1FTUdkIWPm0HKTssLIrQ==/live/c7eds/Paraguay_TV/SA_Live_dash_enc/Paraguay_TV.mpd",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/a7d-OOgM-KD2XsTTttgI4w?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://play-fulltv.com.ar/zuperplay/playtv/results.php?keyid=01dd2887ed345bc7642dabdb48d03d01&key=54e68667949f5b569ff0fcd434f4d243",
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py/",
