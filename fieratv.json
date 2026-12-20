@@ -1568,16 +1568,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 3234,
-                "_local_category_id": 113,
-                "section": "live",
-                "name": "CANAL 8",
-                "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
-                "icono": "https://imagizer.imageshack.com/img921/6871/pgW3xV.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 3236,
                 "_local_category_id": 113,
                 "section": "live",
