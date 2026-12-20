@@ -1828,19 +1828,6 @@
                 }
             },
             {
-                "_local_id": 5217,
-                "_local_category_id": 113,
-                "section": "live",
-                "name": "ASPEN TV",
-                "url": "https://copacogen.desdeparaguay.net/aspentv/aspentv/chunklist_w632568593.m3u8?adim=traccion",
-                "icono": "https://i.postimg.cc/3NnCxv6K/aspenlogo.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "_local_id": 5220,
                 "_local_category_id": 113,
                 "section": "live",
