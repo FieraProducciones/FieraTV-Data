@@ -1882,6 +1882,16 @@
                     "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
+            },
+            {
+                "_local_id": 5240,
+                "_local_category_id": 113,
+                "section": "live",
+                "name": "MBOCAYATY TV",
+                "url": "https://edge.enhdtv.com/8050/tracks-v1a1/mono.m3u8",
+                "icono": "https://paraguayonline.net/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-26-at-11.06.00.jpeg",
+                "type": "HLS",
+                "drm_license_uri": ""
             }
         ]
     },
