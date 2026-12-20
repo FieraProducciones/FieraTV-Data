@@ -1723,6 +1723,19 @@
                 }
             },
             {
+                "_local_id": 4953,
+                "_local_category_id": 113,
+                "section": "live",
+                "name": "PARANA TV",
+                "url": "https://edge.enhdtv.com/8050/tracks-v1a1/mono.m3u8",
+                "icono": "https://i.postimg.cc/QxVRhC4S/PARANA-TV.jpg",
+                "type": "HLS",
+                "drm_license_uri": "",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
                 "_local_id": 4960,
                 "_local_category_id": 113,
                 "section": "live",
