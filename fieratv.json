@@ -4803,16 +4803,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 3312,
-                "_local_category_id": 117,
-                "section": "live",
-                "name": "GINO  PARADISE 2",
-                "url": "https://stream.profi-net.sk/tmr/STREAM52.stream/chunklist_w1084626665.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/5030/HkOgfB.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 4845,
                 "_local_category_id": 117,
                 "section": "live",
