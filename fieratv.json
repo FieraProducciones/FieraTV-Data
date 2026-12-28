@@ -5,16 +5,6 @@
         "name": "FIERA PRODUCCIONES",
         "samples": [
             {
-                "_local_id": 5245,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "TEST 4",
-                "url": "http://bitzpro.org:8000/hls/fieratv/index.m3u8?token=",
-                "icono": "",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 3166,
                 "_local_category_id": 107,
                 "section": "live",
