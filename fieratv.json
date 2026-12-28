@@ -126,7 +126,7 @@
                 "_local_category_id": 109,
                 "section": "live",
                 "name": "MONUMENTAL TV",
-                "url": "https://rds3tf.desdeparaguay.net/monumentaltv/monumentaltv_int_alta/playlist.m3u8?k=66a7489c2575d9ba98e4cb74c616d31bc2a054114d20d892c1ba7c152acd246c&exp=1798488909",
+                "url": "https://rds3tf.desdeparaguay.net/monumentaltv/monumentaltv_int_alta/playlist.m3u8?k=84e9056512204a2559637c9eb2c3ffb2d29be6960f9bbde9e87adb9b8bc2a359&exp=1798490810",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/monumental-fm_a475bc7540824a468ca857af6cd2fd84.png",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -655,7 +655,7 @@
                 "_local_category_id": 112,
                 "section": "live",
                 "name": "E40 TV",
-                "url": "https://rds3tf.desdeparaguay.net/e40tv/e40tv_int_alta/playlist.m3u8?k=66a7489c2575d9ba98e4cb74c616d31bc2a054114d20d892c1ba7c152acd246c&exp=1798488909",
+                "url": "https://rds3tf.desdeparaguay.net/e40tv/e40tv_int_alta/playlist.m3u8?k=a2c96e5ebbb0337b75b13a3d458ffed75f5d98dfe1bcb2b6b43c118750d7ce5b&exp=1798490811",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -847,7 +847,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "LA TELE (OFICIAL)",
-                "url": "https://rds3tf.desdeparaguay.net/latele/latele_int_alta/playlist.m3u8?k=ee7076ea183c1c99468bd85447862d75af108f36fc905f0d919299c49c721fb6&exp=1798488883",
+                "url": "https://rds3tf.desdeparaguay.net/latele/latele_int_med/playlist.m3u8?k=3867a498881d65e39a125b4b82a8f1e86b94128ee9c14078ac054ec7733522d9&exp=1798490815",
                 "icono": "https://aws.desdeparaguay.net/img/canal-latele-comp.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -857,7 +857,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "NPY (OFICIAL)",
-                "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=ee7076ea183c1c99468bd85447862d75af108f36fc905f0d919299c49c721fb6&exp=1798488883",
+                "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=a6755445f679f117d817beee0772b6aae9ca3246672a91e8201eacf4dc202b2a&exp=1798490832",
                 "icono": "https://aws.desdeparaguay.net/img/canal-npy-comp.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
