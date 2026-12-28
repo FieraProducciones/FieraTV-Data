@@ -641,6 +641,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 3202,
+                "_local_category_id": 112,
+                "section": "live",
+                "name": "E40 TV",
+                "url": "https://rds3tf.desdeparaguay.net/e40tv/e40tv_int_alta/chunklist_w1692334691.m3u8?k=8428ed8c83f59530cc593adefb21d10bdd1fecea555c5f21b7e7325d2dbf2d1e&exp=1798485647",
+                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 3206,
                 "_local_category_id": 112,
                 "section": "live",
