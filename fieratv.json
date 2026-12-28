@@ -122,6 +122,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 3180,
+                "_local_category_id": 109,
+                "section": "live",
+                "name": "MONUMENTAL TV",
+                "url": "https://rds3tf.desdeparaguay.net/monumentaltv/monumentaltv_int_alta/playlist.m3u8?k=66a7489c2575d9ba98e4cb74c616d31bc2a054114d20d892c1ba7c152acd246c&exp=1798488909",
+                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/monumental-fm_a475bc7540824a468ca857af6cd2fd84.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 4798,
                 "_local_category_id": 109,
                 "section": "live",
