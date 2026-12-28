@@ -4773,16 +4773,6 @@
                 "drm_license_uri": ""
             },
             {
-                "_local_id": 4521,
-                "_local_category_id": 117,
-                "section": "live",
-                "name": "PUENTE INTEGRACION",
-                "url": "https://video02.logicahost.com.br/portaldacidade/fozpontedaintegracao.stream/chunklist_w1307136899.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/5030/HkOgfB.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 4522,
                 "_local_category_id": 117,
                 "section": "live",
