@@ -1,5 +1,112 @@
 [
     {
+        "_local_id": 107,
+        "section": "live",
+        "name": "FIERA PRODUCCIONES",
+        "samples": [
+            {
+                "_local_id": 3166,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "FIERA HD",
+                "url": "https://fieratvhd.com/hls/fieratv.m3u8",
+                "icono": "https://imagizer.imageshack.com/img921/4702/OcIpwu.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 4524,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "FIERA TV 2",
+                "url": "http://bitzpro.org:8000/hls/fieratv/index.m3u8?token=1f963d71",
+                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5242,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "FIERA TV 3",
+                "url": "http://bitzpro.org:8000/live/fieratv/1111234929293y3y/fieratv.ts",
+                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3169,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "WIZZI TV",
+                "url": "https://fieratvhd.com/hls/wizzitv.m3u8",
+                "icono": "https://imagizer.imageshack.com/img921/223/QiEK5I.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3168,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "SKYNET HD",
+                "url": "https://lbgo.bozztv.com/ssh101/ssh101/pyeventos/playlist.m3u8",
+                "icono": "https://imagizer.imageshack.com/img922/2273/CJe9QJ.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5229,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "TV UNICA HD",
+                "url": "https://183.giatvcdn.com/ssh101/ssh101/tvunica/chunks.m3u8",
+                "icono": "https://i.ibb.co/bg65Ng8j/20261118-151431.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3171,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "DRONE TV HD",
+                "url": "https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSevdm_BgINzvVMjW5-ZNLIVIUuMczy6TFuiZ4ctSII6w&s",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3167,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "FIERA TV  EVENTOS",
+                "url": "https://customer-99q9mx4qkcywvxqj.cloudflarestream.com/79b22e61b889a48fab2a1fbc4489faae/manifest/video.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3170,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "RED DIGITAL",
+                "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
+                "icono": "https://imagizer.imageshack.com/img924/5137/GaI9sz.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 3172,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "SPACE LIVE",
+                "url": "https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
+                "icono": "https://www.elgrupoinformatico.com/static/manuales/2026/04/plutotv-spacelive-1200x675.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            }
+        ]
+    },
+    {
         "_local_id": 109,
         "section": "live",
         "name": "PARAGUAY 🇵🇾2",
@@ -680,113 +787,6 @@
                 "name": "REPUBLICA TV",
                 "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/chunklist_w307468788.m3u8",
                 "icono": "https://imagizer.imageshack.com/img923/6656/CBdfQf.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            }
-        ]
-    },
-    {
-        "_local_id": 107,
-        "section": "live",
-        "name": "FIERA PRODUCCIONES",
-        "samples": [
-            {
-                "_local_id": 3166,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "FIERA HD",
-                "url": "https://fieratvhd.com/hls/fieratv.m3u8",
-                "icono": "https://imagizer.imageshack.com/img921/4702/OcIpwu.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 4524,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "FIERA TV 2",
-                "url": "http://bitzpro.org:8000/hls/fieratv/index.m3u8?token=1f963d71",
-                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5242,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "FIERA TV 3",
-                "url": "http://bitzpro.org:8000/live/fieratv/1111234929293y3y/fieratv.ts",
-                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3169,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "WIZZI TV",
-                "url": "https://fieratvhd.com/hls/wizzitv.m3u8",
-                "icono": "https://imagizer.imageshack.com/img921/223/QiEK5I.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3168,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "SKYNET HD",
-                "url": "https://lbgo.bozztv.com/ssh101/ssh101/pyeventos/playlist.m3u8",
-                "icono": "https://imagizer.imageshack.com/img922/2273/CJe9QJ.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 5229,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "TV UNICA HD",
-                "url": "https://183.giatvcdn.com/ssh101/ssh101/tvunica/chunks.m3u8",
-                "icono": "https://i.ibb.co/bg65Ng8j/20261118-151431.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3171,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "DRONE TV HD",
-                "url": "https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSevdm_BgINzvVMjW5-ZNLIVIUuMczy6TFuiZ4ctSII6w&s",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3167,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "FIERA TV  EVENTOS",
-                "url": "https://customer-99q9mx4qkcywvxqj.cloudflarestream.com/79b22e61b889a48fab2a1fbc4489faae/manifest/video.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3170,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "RED DIGITAL",
-                "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
-                "icono": "https://imagizer.imageshack.com/img924/5137/GaI9sz.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3172,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "SPACE LIVE",
-                "url": "https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
-                "icono": "https://www.elgrupoinformatico.com/static/manuales/2026/04/plutotv-spacelive-1200x675.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
             }
