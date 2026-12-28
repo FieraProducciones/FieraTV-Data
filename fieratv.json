@@ -691,16 +691,6 @@
         "name": "FIERA PRODUCCIONES",
         "samples": [
             {
-                "_local_id": 5242,
-                "_local_category_id": 107,
-                "section": "live",
-                "name": "FIERA TV 3",
-                "url": "http://bitzpro.org:8000/get/fieratv/1111234929293y3y.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "_local_id": 3166,
                 "_local_category_id": 107,
                 "section": "live",
@@ -718,6 +708,16 @@
                 "url": "http://bitzpro.org:8000/hls/fieratv/index.m3u8?token=1f963d71",
                 "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
                 "type": "CLEARKEY",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5242,
+                "_local_category_id": 107,
+                "section": "live",
+                "name": "FIERA TV 3",
+                "url": "http://bitzpro.org:8000/live/fieratv/1111234929293y3y/fieratv.ts",
+                "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
+                "type": "HLS",
                 "drm_license_uri": ""
             },
             {
