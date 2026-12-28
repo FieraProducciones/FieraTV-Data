@@ -861,6 +861,36 @@
                 "icono": "https://aws.desdeparaguay.net/img/canal-npy-comp.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5249,
+                "_local_category_id": 233,
+                "section": "live",
+                "name": "ABC TV (OFICIAL)",
+                "url": "https://www.abc.com.py/tv/",
+                "icono": "https://www.dailymotion.com/thumbnail/video/kQRS6ZAjGuMkByE4Mtc",
+                "type": "WEBVIEW",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5250,
+                "_local_category_id": 233,
+                "section": "live",
+                "name": "TRECE (OFICIAL)",
+                "url": "https://trece.com.py/",
+                "icono": "https://www.dailymotion.com/thumbnail/video/xak2neu",
+                "type": "WEBVIEW",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5251,
+                "_local_category_id": 233,
+                "section": "live",
+                "name": "UNICANAL (OFICIAL)",
+                "url": "https://unicanal.com.py/",
+                "icono": "https://www.dailymotion.com/thumbnail/video/xak2lou",
+                "type": "WEBVIEW",
+                "drm_license_uri": ""
             }
         ]
     },
