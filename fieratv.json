@@ -126,7 +126,7 @@
                 "_local_category_id": 109,
                 "section": "live",
                 "name": "MONUMENTAL TV",
-                "url": "https://rds3tf.desdeparaguay.net/monumentaltv/monumentaltv_int_med/playlist.m3u8?k=7a1f6808dfa2fca56b2bb0a7dcbe0b0be901ea031845aa56b23a3ee8678d327f&exp=1798492329",
+                "url": "https://rds3tf.desdeparaguay.net/monumentaltv/monumentaltv_int_med/playlist.m3u8?k=186c5de517e3081330b0594a88bf0f4f3b25e76c4499ccf03d7416217c04097d&exp=1798492466",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/monumental-fm_a475bc7540824a468ca857af6cd2fd84.png",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -655,7 +655,7 @@
                 "_local_category_id": 112,
                 "section": "live",
                 "name": "E40 TV",
-                "url": "https://rds3tf.desdeparaguay.net/e40tv/e40tv_int_med/playlist.m3u8?k=429881567c93255f0704786b1b20c30706144c061a2effbc26e271c1763173ac&exp=1798492330",
+                "url": "https://rds3tf.desdeparaguay.net/e40tv/e40tv_int_med/playlist.m3u8?k=39bbcf64f400f53d0b66beb196fb84e5bf26b337360aff95a1637a7ef87592d0&exp=1798492467",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -837,7 +837,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "TELEFUTURO (OFICIAL)",
-                "url": "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_med/playlist.m3u8?k=eab7d8e0d6bf7eda6479e90fcaddca03b2ebdcff0f4a6a20fe189ae3ef345296&exp=1798492332",
+                "url": "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_med/playlist.m3u8?k=39bbcf64f400f53d0b66beb196fb84e5bf26b337360aff95a1637a7ef87592d0&exp=1798492467",
                 "icono": "https://aws.desdeparaguay.net/img/canal-tf-comp.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -847,7 +847,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "LA TELE (OFICIAL)",
-                "url": "https://rds3tf.desdeparaguay.net/latele/latele_int_med/playlist.m3u8?k=eab7d8e0d6bf7eda6479e90fcaddca03b2ebdcff0f4a6a20fe189ae3ef345296&exp=1798492332",
+                "url": "https://rds3tf.desdeparaguay.net/latele/latele_int_baja/playlist.m3u8?k=39bbcf64f400f53d0b66beb196fb84e5bf26b337360aff95a1637a7ef87592d0&exp=1798492467",
                 "icono": "https://aws.desdeparaguay.net/img/canal-latele-comp.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -857,8 +857,38 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "NPY (OFICIAL)",
-                "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_baja/playlist.m3u8?k=eab7d8e0d6bf7eda6479e90fcaddca03b2ebdcff0f4a6a20fe189ae3ef345296&exp=1798492332",
+                "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_med/playlist.m3u8?k=986d0d469097c6c016cdfbb277cf4b9133fddce60978ec652f88259f3a483e99&exp=1798492476",
                 "icono": "https://aws.desdeparaguay.net/img/canal-npy-comp.jpg",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5249,
+                "_local_category_id": 233,
+                "section": "live",
+                "name": "ABC TV (OFICIAL)",
+                "url": "https://cdndirector.dailymotion.com/cdn/live/video/x9skr3m.m3u8?sec=sl3xffcn8YtpR_Vx9PKxccszHn-ysGC--r8IF8xuo6kk1f1OyNeOcC4xOirvz1Nq_TxkEJQR_yF5knzK4XxN8Aq4f77iag5m2SKRBT5mc7o&dmTs=20472&dmV1st=014D11102E43ADEF61CD534121768299",
+                "icono": "https://www.dailymotion.com/thumbnail/video/kQRS6ZAjGuMkByE4Mtc",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5250,
+                "_local_category_id": 233,
+                "section": "live",
+                "name": "TRECE (OFICIAL)",
+                "url": "https://cdndirector.dailymotion.com/cdn/live/video/xak2neu.m3u8?sec=HFeURX2kJYxUkx1PkYr1Foq-XkoNvkAO6eprsxM74-46bhN57L-_1pxHc-YM1gDvUqvYRwJKANc3xKeo8aqiGtPkNBfC6tO7hpljZVJLn7Q&dmTs=303672&dmV1st=445F4AE2312340DC7EB0ED244DB697DF",
+                "icono": "https://www.dailymotion.com/thumbnail/video/xak2neu",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
+                "_local_id": 5251,
+                "_local_category_id": 233,
+                "section": "live",
+                "name": "UNICANAL (OFICIAL)",
+                "url": "https://cdndirector.dailymotion.com/cdn/live/video/xak2lou.m3u8?sec=RQEos3ph4zeaRdQvzmQLjXreL9q8p5Gj36NxvreipLDuzgKalEBvUkEJWqLf1GgXF_rUml9-QaT2LhY0WfRtVprgv-HsFd8nEUZTRp6VjXA&dmTs=118376&dmV1st=7800E51AAA6022D479FFDA21A43523CE",
+                "icono": "https://www.dailymotion.com/thumbnail/video/xak2lou",
                 "type": "HLS",
                 "drm_license_uri": ""
             }
