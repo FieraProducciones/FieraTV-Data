@@ -126,7 +126,7 @@
                 "_local_category_id": 109,
                 "section": "live",
                 "name": "MONUMENTAL TV",
-                "url": "https://rds3tf.desdeparaguay.net/monumentaltv/monumentaltv_int_alta/playlist.m3u8?k=8c8dfedb2f7b23414140bb7962e81e8836a28d4da24b83fde65d2945aed89d0b&exp=1798494486",
+                "url": "https://cpadmin.fieratvhd.com/hls/monumental.m3u8",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/monumental-fm_a475bc7540824a468ca857af6cd2fd84.png",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -655,7 +655,7 @@
                 "_local_category_id": 112,
                 "section": "live",
                 "name": "E40 TV",
-                "url": "https://rds3tf.desdeparaguay.net/e40tv/e40tv_int_alta/playlist.m3u8?k=8c8dfedb2f7b23414140bb7962e81e8836a28d4da24b83fde65d2945aed89d0b&exp=1798494486",
+                "url": "https://cpadmin.fieratvhd.com/hls/e40tv.m3u8",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/estacion-40_2e6856af4ddd42d8bde713998d7aae8b.png",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -837,7 +837,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "TELEFUTURO (OFICIAL)",
-                "url": "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=e802f5d63dd3fc26927d8bbc612353f10cfd6d32e721beb51e864896508e1353&exp=1798494490",
+                "url": "https://cpadmin.fieratvhd.com/hls/telefuturo.m3u8",
                 "icono": "https://aws.desdeparaguay.net/img/canal-tf-comp.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -847,7 +847,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "LA TELE (OFICIAL)",
-                "url": "https://rds3tf.desdeparaguay.net/latele/latele_int_alta/playlist.m3u8?k=75cf41b291e458655fd4b02056ab43ceb077f3addd50d23fa9b306f35cef7395&exp=1798494491",
+                "url": "https://cpadmin.fieratvhd.com/hls/latele.m3u8",
                 "icono": "https://aws.desdeparaguay.net/img/canal-latele-comp.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -857,7 +857,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "NPY (OFICIAL)",
-                "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=75cf41b291e458655fd4b02056ab43ceb077f3addd50d23fa9b306f35cef7395&exp=1798494491",
+                "url": "https://cpadmin.fieratvhd.com/hls/npy.m3u8",
                 "icono": "https://aws.desdeparaguay.net/img/canal-npy-comp.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
