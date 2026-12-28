@@ -697,7 +697,7 @@
                 "name": "FIERA TV 2",
                 "url": "http://bitzpro.org:8000/hls/fieratv/index.m3u8?token=1f963d71",
                 "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
-                "type": "HLS",
+                "type": "CLEARKEY",
                 "drm_license_uri": ""
             },
             {
