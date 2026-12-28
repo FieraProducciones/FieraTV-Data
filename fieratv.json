@@ -4763,6 +4763,16 @@
                 "drm_license_uri": ""
             },
             {
+                "_local_id": 3316,
+                "_local_category_id": 117,
+                "section": "live",
+                "name": "FOZ DO IGUZU",
+                "url": "https://5b33b873179a2.streamlock.net:1443/camerafozaduana/camerafozaduana.stream/chunklist_w2112817403.m3u8",
+                "icono": "https://imagizer.imageshack.com/img923/5030/HkOgfB.png",
+                "type": "HLS",
+                "drm_license_uri": ""
+            },
+            {
                 "_local_id": 4843,
                 "_local_category_id": 117,
                 "section": "live",
@@ -4818,16 +4828,6 @@
                 "section": "live",
                 "name": "AQUA PARK TATRALANDIA",
                 "url": "https://stream.profi-net.sk/tmr/STREAM48.stream/chunklist_w698233152.m3u8",
-                "icono": "https://imagizer.imageshack.com/img923/5030/HkOgfB.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "_local_id": 3316,
-                "_local_category_id": 117,
-                "section": "live",
-                "name": "FOZ DO IGUZU",
-                "url": "https://5b33b873179a2.streamlock.net:1443/camerafozaduana/camerafozaduana.stream/chunklist_w2112817403.m3u8",
                 "icono": "https://imagizer.imageshack.com/img923/5030/HkOgfB.png",
                 "type": "HLS",
                 "drm_license_uri": ""
