@@ -867,7 +867,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "ABC TV (OFICIAL)",
-                "url": "https://www.abc.com.py/tv/",
+                "url": "https://geo.dailymotion.com/player/x1b1gw.html?video=kQRS6ZAjGuMkByE4Mtc&mute=true&autoplay=true",
                 "icono": "https://www.dailymotion.com/thumbnail/video/kQRS6ZAjGuMkByE4Mtc",
                 "type": "WEBVIEW",
                 "drm_license_uri": ""
@@ -877,7 +877,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "TRECE (OFICIAL)",
-                "url": "https://trece.com.py/",
+                "url": "https://geo.dailymotion.com/player/x1ilma.html?video=xak2neu&mute=true&autoplay=true",
                 "icono": "https://www.dailymotion.com/thumbnail/video/xak2neu",
                 "type": "WEBVIEW",
                 "drm_license_uri": ""
@@ -887,7 +887,7 @@
                 "_local_category_id": 233,
                 "section": "live",
                 "name": "UNICANAL (OFICIAL)",
-                "url": "https://unicanal.com.py/",
+                "url": "https://geo.dailymotion.com/player/x1ilma.html?video=xak2lou&mute=true&autoplay=true",
                 "icono": "https://www.dailymotion.com/thumbnail/video/xak2lou",
                 "type": "WEBVIEW",
                 "drm_license_uri": ""
