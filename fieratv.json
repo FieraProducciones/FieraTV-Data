@@ -11,7 +11,7 @@
                 "name": "TEST 4",
                 "url": "http://bitzpro.org:8000/hls/fieratv/index.m3u8?token=",
                 "icono": "",
-                "type": "CLEARKEY",
+                "type": "HLS",
                 "drm_license_uri": ""
             },
             {
