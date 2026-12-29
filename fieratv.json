@@ -879,7 +879,7 @@
                 "name": "TRECE (OFICIAL)",
                 "url": "https://geo.dailymotion.com/player/x1ilma.html?video=xak2neu&mute=true&autoplay=true",
                 "icono": "https://www.dailymotion.com/thumbnail/video/xak2neu",
-                "type": "HLS",
+                "type": "WEBVIEW",
                 "drm_license_uri": ""
             },
             {
@@ -889,7 +889,7 @@
                 "name": "UNICANAL (OFICIAL)",
                 "url": "https://geo.dailymotion.com/player/x1ilma.html?video=xak2lou&mute=true&autoplay=true",
                 "icono": "https://www.dailymotion.com/thumbnail/video/xak2lou",
-                "type": "HLS",
+                "type": "WEBVIEW",
                 "drm_license_uri": ""
             }
         ]
